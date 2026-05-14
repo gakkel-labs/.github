@@ -1,14 +1,29 @@
-# gakkel-swarm-simulator
+# Gakkel Universe
 
-> Distributed simulator of coordinated underwater drone swarms.
-> Reynolds' Boids model with obstacle avoidance and threat response.
+Personal projects exploring deep-sea robotics, named after the
+[Gakkel Ridge](https://en.wikipedia.org/wiki/Gakkel_Ridge) — one of the least
+explored underwater mountain ranges on Earth, in the Arctic Ocean.
 
-[![CI](https://github.com/gakkel/swarm-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/gakkel/swarm-simulator/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/projects/jdk/21/)
+## Projects
 
-![Demo GIF](docs/assets/demo.gif)
+### [swarm-simulator](https://github.com/gakkel/swarm-simulator)
+Distributed simulator of coordinated AUV swarms. Boids model, gRPC streaming,
+Unity 3D viewer.
 
-Part of the [Gakkel universe](https://github.com/gakkel) of personal projects
-exploring deep-sea robotics: [fleet-dashboard](https://github.com/gakkel/fleet-dashboard),
-[drone-embedded](https://github.com/gakkel/drone-embedded).
+### [fleet-dashboard](https://github.com/gakkel/fleet-dashboard)
+Supervision dashboard for underwater drone fleets.
+
+### [drone-embedded](https://github.com/gakkel/drone-embedded)
+Embedded firmware experiments for underwater drones.
+
+## Themes
+
+- Underwater autonomous vehicles (AUVs)
+- Multi-agent coordination
+- Simulation-to-real transfer
+- Distributed architectures (gRPC, edge computing)
+
+---
+
+These projects are developed for learning and exploration. Contributions and
+discussions welcome via issues.
